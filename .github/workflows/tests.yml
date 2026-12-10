@@ -1,7 +1,7 @@
 name: tests
 on: [push, pull_request]
 env:
-  JOLT_VERSION: 0.8.24
+  JOLT_VERSION: 0.8.34
 jobs:
   test:
     runs-on: ubuntu-24.04
