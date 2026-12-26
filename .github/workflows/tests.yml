@@ -6,7 +6,7 @@ on:
   pull_request:
   workflow_call:
 env:
-  JOLT_VERSION: 0.8.36
+  JOLT_VERSION: 0.8.37
 jobs:
   test:
     runs-on: ubuntu-24.04
